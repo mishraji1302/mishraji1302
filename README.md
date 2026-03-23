@@ -5,21 +5,23 @@
 🚀 Interested in Software Development and AI
 
 ## 🛠 Skills
-- Java
+- Advance Java
+- Advance Python
 - Data Structures & Algorithms
 - PHP
 - MySQL
+- MongoDB
 - HTML, CSS, JavaScript
 
  ## 🌱 Currently Learning
 - Advanced Java
-- Operating Systems
+- Machine Learning 
 - Data Structures & Algorithms
 - Full Stack Development
 
 ## 🚀 Projects
-🔹 Chat Application (Java Socket Programming + MySQL + Multithreading) 
-🔹 Lost and Found Management System (PHP + MySQL)  
+🔹 Bishop- The Future Bank 
+🔹 Customer Management System (Java + MySQL)  
 🔹 AI Powered Water Quality Management System ( Machine Learning Models + Python )
 
 <!--
