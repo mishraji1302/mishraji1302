@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Arnav Mishra</h1>
-<h3 align="center">A 3rd Year CSE Student</h3>
+<h3 align="center">A Final Year Computer Science Student</h3>
 
-- 🔭 I’m currently working on **BISHOP-The Future Bank**
+- 🔭 I’m currently working on **WHYRANK**
 
 - 🌱 I’m currently learning **DSA , Adv Java , FSD**
 
